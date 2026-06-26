@@ -65,14 +65,14 @@ ECommerceManagementSystem/
 ### Prerequisites
 - **JDK 17+** installed
 - **MySQL 8.0+** installed and running
-- **IntelliJ IDEA** (Community or Ultimate)
+- **Eclipse IDE**
 - **MySQL Connector/J** (JDBC driver JAR)
 
 ### Steps
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/ECommerceManagementSystem.git
+   git clone https://github.com/dhanushr-dev/ECommerceManagementSystem.git
    cd ECommerceManagementSystem
    ```
 
@@ -83,13 +83,19 @@ ECommerceManagementSystem/
      mysql -u root -p < sql/schema.sql
      ```
 
-3. **Open in IntelliJ IDEA**
-   - File → Open → Select the project folder
-   - Mark `src/` as the Sources Root (Right-click → Mark Directory As → Sources Root)
+3. **Open in Eclipse IDE**
+   - Open Eclipse IDE
+   - Go to **File** → **Import...**
+   - Select **General** → **Existing Projects into Workspace** and click **Next**
+   - Click **Browse** and select the root directory of the project (`d:\E-Commerce System`)
+   - Click **Finish**
 
 4. **Add MySQL JDBC Driver**
-   - Download `mysql-connector-j-8.x.x.jar` from [MySQL Downloads](https://dev.mysql.com/downloads/connector/j/)
-   - File → Project Structure → Libraries → Add JAR → Select the downloaded JAR
+   - The driver is located in the `lib/` directory and should be pre-configured.
+   - If you need to manually configure it: Right-click the project → **Build Path** → **Configure Build Path...**
+   - Under **Libraries**, click **Add External JARs...**
+   - Select `lib/mysql-connector-j-8.0.33.jar` and click **Open**
+   - Click **Apply and Close**
 
 5. **Update database credentials** (if different from defaults)
    - Open `src/com/ecommerce/db/DBConnection.java`
@@ -97,7 +103,7 @@ ECommerceManagementSystem/
 
 6. **Run the application**
    - Open `src/com/ecommerce/Main.java`
-   - Click the green **Run** button or press `Shift + F10`
+   - Right-click anywhere in the file → **Run As** → **Java Application**
 
 ### Sample Login Credentials
 
@@ -117,7 +123,7 @@ ECommerceManagementSystem/
 | **JDBC** | Database connectivity (no ORM) |
 | **MySQL 8.0** | Relational database |
 | **SQL** | Schema design, queries, transactions |
-| **IntelliJ IDEA** | IDE for development |
+| **Eclipse IDE** | IDE for development |
 | **Git & GitHub** | Version control |
 
 ---
@@ -130,16 +136,6 @@ ECommerceManagementSystem/
 - **Singleton Connection** — `DBConnection` ensures a single shared connection instance
 - **Try-with-Resources** — All JDBC resources (`Connection`, `PreparedStatement`, `ResultSet`) are auto-closed
 - **PreparedStatement** — All queries use parameterized statements to prevent SQL injection
-
----
-
-## 🤖 AI Tools Used
-
-This project was built with the assistance of **Claude AI** (Anthropic). AI was used for:
-- Code generation and scaffolding
-- Debugging and error resolution
-- Improving code structure and development productivity
-- README and documentation generation
 
 ---
 
