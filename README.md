@@ -139,6 +139,13 @@ ECommerceManagementSystem/
 
 ---
 
+## 👤 Author
+
+**Dhanush**
+* LinkedIn: [dhanushr-dev](https://www.linkedin.com/in/dhanushr-dev/)
+
+---
+
 ## 📄 License
 
 This project is for educational purposes. Feel free to use and modify it as needed.
